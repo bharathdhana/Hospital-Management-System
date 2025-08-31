@@ -1,0 +1,56 @@
+To Connect with MySQL Database:
+1. Add the MySQL Connector/J dependency to your project.
+2. Load the MySQL JDBC driver in your code.
+3. Establish a connection using DriverManager.getConnection(url, username, password).
+
+To Connect with JDBC DriverManager
+1. mysql-connector-j-8.x.x.jar. into your project's classpath, named lib folder
+2. Navigate to your project's root directory, not src Directory
+3. Compile the Java files using:
+   javac -cp ".;lib\mysql-connector-j-8.x.x.jar" src\*.java
+4. Run the Main class using:
+
+
+To Configure vscode
+.vscode/settings.json
+{
+  "java.project.referencedLibraries": [
+    "lib/**/*.jar"
+  ]
+}
+
+To Clean and Rebuild after Configuration:
+Move to your project's root directory and execute:
+cd "c:\Users\Bharath\Documents\Full Stack Journey\Hospital Management System\src"
+>>
+javac -cp .;../lib/mysql-connector-j-9.4.0.jar -d ../bin *.java
+
+
+Run the Main class path using:
+java -cp ../bin;../lib/mysql-connector-j-9.4.0.jar Hospital
+
+
+
+(Optional) If Failing:
+This Command Checks the jar dependency in your project and rebuild it, if not restart vs code.
+jar tf ../lib/mysql-connector-j-9.4.0.jar | findstr jdbc.Driver
+
+If successfully run: You see:
+com/mysql/cj/jdbc/Driver.class
+
+1.Move to Directory:
+c:\Users\Bharath\Documents\Full Stack Journey\Hospital Management System\src
+
+2.Compile All .class Files to bin folder:
+javac -cp .;../lib/mysql-connector-j-9.4.0.jar -d ../bin *.java
+
+3.Run program with jar in classpath:
+java -cp ../bin;../lib/mysql-connector-j-9.4.0.jar Hospital
+
+
+If Failed Again:
+javac -cp "lib/mysql-connector-j-9.4.0.jar;src" -d bin src\*.java
+
+
+To Run:
+java -cp "bin;lib/mysql-connector-j-9.4.0.jar" Hospital

@@ -1,0 +1,28 @@
+
+
+{
+     "java.project.referencedLibraries": [
+    "lib/mysql-connector-j-9.4.0.jar"
+  ],
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "xprotocol",
+                "enableSsl": "Disabled"
+            },
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 33060,
+            "driver": "MySQL",
+            "name": "MySQL Local",
+            "database": "hospital",
+            "username": "root",
+            "password": "bharath@1",
+            "connectionTimeout": 30
+        }
+    ]
+}
+
+
